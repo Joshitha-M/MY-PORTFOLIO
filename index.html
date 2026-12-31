@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#071522">
+<meta name="description" content="Joshitha M — Electronics and Communication Engineering student exploring IoT, VLSI design, embedded systems and electronics prototyping.">
+<title>Joshitha M | Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#071522;--panel:#0c2030;--panel2:#10283a;--ink:#eef5f5;--muted:#a8bbc2;--teal:#45d5c3;--line:rgba(190,220,224,.14);--gold:#d9b879}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:"DM Sans",sans-serif;line-height:1.65}a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 44px));margin:auto}.mono,.eyebrow,.nav a,.tag,.index,.date{font-family:"DM Mono",monospace}.topbar{position:sticky;top:0;z-index:20;background:rgba(7,21,34,.88);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}.nav{height:72px;display:flex;align-items:center;justify-content:space-between}.brand{font-family:Manrope,sans-serif;font-weight:800;letter-spacing:.08em;font-size:14px}.brand span{color:var(--teal)}.navlinks{display:flex;gap:24px;align-items:center}.nav a{font-size:11px;color:var(--muted);letter-spacing:.08em;text-transform:uppercase}.nav a:hover{color:var(--teal)}.menu{display:none;background:none;color:var(--ink);border:1px solid var(--line);padding:8px 12px;border-radius:4px}
+.hero{min-height:650px;display:grid;grid-template-columns:1.25fr .75fr;align-items:center;gap:60px;padding:88px 0 90px;position:relative}.hero:after{content:"";position:absolute;width:420px;height:420px;border:1px solid rgba(69,213,195,.12);border-radius:50%;right:0;top:90px;box-shadow:0 0 0 55px rgba(69,213,195,.025),0 0 0 110px rgba(69,213,195,.018);pointer-events:none}.eyebrow{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--teal)}h1,h2,h3,p{margin-top:0}h1{font:800 clamp(48px,7vw,88px)/.98 Manrope,sans-serif;letter-spacing:-.065em;margin:24px 0}.hero h1 span{display:block;color:var(--teal)}.hero-copy{max-width:610px;color:var(--muted);font-size:17px}.motto{font:700 14px Manrope,sans-serif;letter-spacing:.28em;color:var(--gold);margin:30px 0}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-flex;padding:13px 18px;border:1px solid var(--teal);font:500 11px "DM Mono";letter-spacing:.08em;text-transform:uppercase;color:var(--teal);transition:.2s}.btn.primary{background:var(--teal);color:#061a23}.btn:hover{transform:translateY(-2px);background:var(--teal);color:#061a23}.monogram{z-index:1;justify-self:center;width:min(300px,75%);aspect-ratio:1;border:1px solid rgba(69,213,195,.45);border-radius:50%;display:grid;place-items:center;position:relative;background:radial-gradient(circle at 35% 30%,#164452,#0b2636 60%,#081a28);box-shadow:0 0 90px rgba(69,213,195,.08)}.monogram:before,.monogram:after{content:"";position:absolute;inset:16px;border:1px solid rgba(69,213,195,.22);border-radius:50%}.monogram:after{inset:-20px;border-color:rgba(217,184,121,.18)}.monogram strong{font:800 78px Manrope;letter-spacing:-.08em;color:var(--teal)}.monogram small{position:absolute;bottom:46px;font:10px "DM Mono";letter-spacing:.2em;color:var(--muted)}
+section{padding:88px 0;border-top:1px solid var(--line)}.section-head{display:grid;grid-template-columns:180px 1fr;gap:28px;margin-bottom:42px}.index{font-size:11px;color:var(--teal);letter-spacing:.12em}.section-head h2{font:700 clamp(30px,4vw,48px)/1.1 Manrope;letter-spacing:-.04em;margin:8px 0 14px}.section-head p{color:var(--muted);max-width:650px;margin:0}.about-grid{display:grid;grid-template-columns:1.3fr .7fr;gap:60px}.about-text{font-size:17px;color:var(--muted);max-width:680px}.stats{display:grid;grid-template-columns:1fr 1fr;gap:12px}.stat{background:var(--panel);border:1px solid var(--line);padding:22px}.stat b{display:block;font:700 26px Manrope;color:var(--teal)}.stat span{font-size:12px;color:var(--muted)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.card{background:var(--panel);border:1px solid var(--line);padding:25px;min-height:190px;transition:.2s}.card:hover{border-color:rgba(69,213,195,.55);transform:translateY(-3px)}.card .num{font:11px "DM Mono";color:var(--teal)}.card h3{font:650 19px Manrope;margin:22px 0 10px}.card p{color:var(--muted);font-size:14px;margin:0}.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}.tag{font-size:10px;color:#b8d5d7;background:#143342;padding:6px 9px;border-radius:2px}
+.timeline{border-left:1px solid rgba(69,213,195,.35);margin-left:8px;padding-left:30px;display:grid;gap:28px}.event{position:relative;max-width:760px}.event:before{content:"";position:absolute;width:9px;height:9px;border-radius:50%;background:var(--teal);left:-35px;top:8px;box-shadow:0 0 0 5px rgba(69,213,195,.1)}.date{font-size:10px;color:var(--gold);letter-spacing:.12em}.event h3{font:650 19px Manrope;margin:7px 0}.event p{color:var(--muted);margin:0;font-size:14px}
+.skill-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}.skill{padding:24px;background:var(--panel);border:1px solid var(--line)}.skill h3{font:600 12px "DM Mono";letter-spacing:.12em;color:var(--teal);text-transform:uppercase}.skill p{color:var(--muted);margin:0;font-size:15px}
+.credential-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.credential{background:var(--panel);border:1px solid var(--line);overflow:hidden;cursor:pointer;transition:.2s}.credential:hover{transform:translateY(-4px);border-color:var(--teal)}.credential img{width:100%;aspect-ratio:1.42;object-fit:cover;object-position:center;display:block;background:#fff}.credential-info{padding:17px}.credential-info h3{font:600 15px Manrope;margin:0 0 6px}.credential-info p{font-size:11px;color:var(--muted);margin:0}.credential-info .date{display:block;margin-top:10px}
+.languages{display:flex;gap:12px;flex-wrap:wrap}.language{border:1px solid var(--line);padding:12px 18px;color:var(--muted);font:12px "DM Mono"}
+.contact{background:linear-gradient(130deg,#0c2736,#0a1b2a);padding:52px;border:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:30px}.contact h2{font:700 clamp(28px,4vw,44px) Manrope;letter-spacing:-.04em;margin:10px 0}.contact p{color:var(--muted);margin:0}.contact-links{display:flex;gap:10px;flex-wrap:wrap}.contact-links a{border:1px solid var(--line);padding:12px 15px;font:11px "DM Mono";color:var(--teal)}
+footer{padding:28px 0;color:#718a95;font:10px "DM Mono";letter-spacing:.08em;display:flex;justify-content:space-between;gap:16px}
+.lightbox{display:none;position:fixed;inset:0;background:rgba(0,0,0,.9);z-index:50;align-items:center;justify-content:center;padding:24px}.lightbox.open{display:flex}.lightbox img{max-width:min(100%,1000px);max-height:90vh;object-fit:contain}.close{position:absolute;top:20px;right:25px;color:white;font-size:30px;background:none;border:0;cursor:pointer}
+@media(max-width:800px){.navlinks{display:none;position:absolute;top:72px;left:0;right:0;background:#091a28;padding:22px;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line)}.navlinks.show{display:flex}.menu{display:block}.hero{grid-template-columns:1fr;gap:50px;padding:70px 0}.hero:after{right:8%;top:auto;bottom:20px;width:260px;height:260px}.monogram{width:210px}.monogram strong{font-size:60px}.section-head{grid-template-columns:1fr;gap:8px}.about-grid{grid-template-columns:1fr;gap:28px}.cards,.credential-grid{grid-template-columns:repeat(2,1fr)}.contact{padding:30px;display:block}.contact-links{margin-top:24px}}
+@media(max-width:520px){.wrap{width:min(100% - 32px,1120px)}.cards,.credential-grid,.skill-grid{grid-template-columns:1fr}.hero-copy{font-size:15px}.stats{grid-template-columns:1fr 1fr}.credential img{aspect-ratio:1.5}footer{flex-direction:column}}
+</style>
+</head>
+<body>
+<header class="topbar"><div class="wrap nav">
+<a class="brand" href="#home">JM<span>.</span> / PORTFOLIO</a>
+<nav class="navlinks" id="navlinks"><a href="#about">About</a><a href="#work">Focus</a><a href="#journey">Journey</a><a href="#skills">Skills</a><a href="#credentials">Credentials</a><a href="#contact">Contact</a></nav>
+<button class="menu" id="menu" aria-label="Toggle menu">MENU</button>
+</div></header>
+<main>
+<div class="wrap hero" id="home">
+<div>
+<div class="eyebrow">ECE STUDENT · TECHNOLOGY ENTHUSIAST</div>
+<h1>JOSHITHA <span>M.</span></h1>
+<p class="hero-copy">First-year B.E. Electronics and Communication Engineering student at KPR Institute of Engineering and Technology, with an interest in IoT, VLSI design, electronics prototyping and embedded systems.</p>
+<div class="motto">LEARN · EXPLORE · BUILD</div>
+<div class="actions"><a class="btn primary" href="#about">Explore my profile</a><a class="btn" href="Joshitha_M_Resume.pdf" download>Download résumé ↗</a></div>
+</div>
+<div class="monogram" aria-label="Joshitha M monogram"><strong>JM</strong><small>ENGINEERING · IN PROGRESS</small></div>
+</div>
+
+<section id="about"><div class="wrap">
+<div class="section-head"><div class="index">01 / THE PERSON</div><div><h2>Curiosity meets practical learning.</h2><p>A snapshot of my academic direction, interests and approach to learning.</p></div></div>
+<div class="about-grid"><div class="about-text">
+<p>I am a first-year Electronics and Communication Engineering student interested in exploring how connected technologies and electronic systems work.</p>
+<p>My areas of interest include the Internet of Things (IoT), VLSI design, electronics prototyping and embedded systems. I am keen to develop practical skills through learning, experimentation and hands-on projects.</p>
+<p>I value communication, teamwork, problem solving and time management, and look forward to building a strong foundation in engineering.</p>
+</div><div class="stats">
+<div class="stat"><b>2026–30</b><span>B.E. ECE · KPRIET</span></div>
+<div class="stat"><b>4</b><span>Core areas of interest</span></div>
+<div class="stat"><b>3</b><span>Languages</span></div>
+<div class="stat"><b>7</b><span>Certificates in this archive</span></div>
+</div></div>
+</div></section>
+
+<section id="work"><div class="wrap">
+<div class="section-head"><div class="index">02 / FOCUS AREAS</div><div><h2>Where I want to explore.</h2><p>Technical interests listed in my résumé, presented as areas of ongoing learning.</p></div></div>
+<div class="cards">
+<article class="card"><span class="num">AREA / 001</span><h3>Internet of Things</h3><p>Exploring connected devices, sensing and communication between electronic systems.</p><div class="chips"><span class="tag">IoT</span><span class="tag">Connected systems</span></div></article>
+<article class="card"><span class="num">AREA / 002</span><h3>VLSI Design</h3><p>Interested in the design foundations behind integrated circuits and semiconductor technology.</p><div class="chips"><span class="tag">VLSI</span><span class="tag">Electronics</span></div></article>
+<article class="card"><span class="num">AREA / 003</span><h3>Electronics Prototyping</h3><p>Building practical understanding through electronic components, circuits and prototypes.</p><div class="chips"><span class="tag">Prototyping</span><span class="tag">Circuits</span></div></article>
+<article class="card"><span class="num">AREA / 004</span><h3>Embedded Systems</h3><p>Learning how hardware and software work together in dedicated electronic systems.</p><div class="chips"><span class="tag">Embedded</span><span class="tag">Systems</span></div></article>
+<article class="card"><span class="num">AREA / 005</span><h3>Programming</h3><p>Developing programming foundations with Python and C, alongside Arduino.</p><div class="chips"><span class="tag">Python</span><span class="tag">C</span><span class="tag">Arduino</span></div></article>
+<article class="card"><span class="num">AREA / 006</span><h3>Web Technologies</h3><p>HTML, CSS and JavaScript are listed as technologies currently being learned.</p><div class="chips"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div></article>
+</div>
+</div></section>
+
+<section id="journey"><div class="wrap">
+<div class="section-head"><div class="index">03 / THE JOURNEY</div><div><h2>Learning, one milestone at a time.</h2><p>Education and participation milestones documented in the supplied résumé and certificates.</p></div></div>
+<div class="timeline">
+<div class="event"><span class="date">2026 — 2030</span><h3>B.E. Electronics and Communication Engineering</h3><p>KPR Institute of Engineering and Technology · Currently in first year.</p></div>
+<div class="event"><span class="date">10 SEPTEMBER 2026</span><h3>Smart India Hackathon 2026 — Internal Hackathon</h3><p>Participated in the internal hackathon and presented a project titled “Belt joint rupture and conveyer belt damages in mining iron ore industry”.</p></div>
+<div class="event"><span class="date">16 DECEMBER 2026</span><h3>Vijay Diwas 2026 — Defence Knowledge Quiz</h3><p>Certificate of participation from HackerRank Campus Crew, KPR IET.</p></div>
+<div class="event"><span class="date">2026</span><h3>Technical and learning programmes</h3><p>Completed MATLAB Onramp and Simulink Onramp, and participated in learning sessions covering AI, machine learning and data analytics.</p></div>
+<div class="event"><span class="date">SCHOOL EDUCATION</span><h3>PSGR Krishnammal Higher Secondary School for Girls</h3><p>Higher Secondary (Class XII) and Secondary (Class X).</p></div>
+</div>
+</div></section>
+
+<section id="skills"><div class="wrap">
+<div class="section-head"><div class="index">04 / TOOLKIT</div><div><h2>Skills in development.</h2><p>Technical and personal skills as listed in the supplied résumé.</p></div></div>
+<div class="skill-grid">
+<div class="skill"><h3>Programming & Platforms</h3><p>Python · C · Arduino</p></div>
+<div class="skill"><h3>Web Technologies</h3><p>HTML · CSS · JavaScript (learning)</p></div>
+<div class="skill"><h3>Areas of Interest</h3><p>Internet of Things (IoT) · VLSI Design · Electronics prototyping · Embedded systems</p></div>
+<div class="skill"><h3>Soft Skills</h3><p>Communication and public speaking · Teamwork and sportsmanship · Quick learner · Problem solving · Time management</p></div>
+</div>
+<div style="margin-top:30px"><div class="eyebrow" style="margin-bottom:14px">LANGUAGES</div><div class="languages"><span class="language">English</span><span class="language">Malayalam</span><span class="language">Tamil</span></div></div>
+</div></section>
+
+<section id="credentials"><div class="wrap">
+<div class="section-head"><div class="index">05 / RECOGNITION</div><div><h2>Learning, documented.</h2><p>A visual archive of the certificates included in the supplied PDF. Select any certificate to view it larger.</p></div></div>
+<div class="credential-grid">
+<article class="credential" data-img="assets/certificates/matlab-onramp.png"><img src="assets/certificates/matlab-onramp.png" alt="MATLAB Onramp certificate"><div class="credential-info"><h3>MATLAB Onramp</h3><p>MathWorks · Course completion</p><span class="date">16 NOV 2026</span></div></article>
+<article class="credential" data-img="assets/certificates/smart-india-hackathon.png"><img src="assets/certificates/smart-india-hackathon.png" alt="Smart India Hackathon certificate"><div class="credential-info"><h3>Smart India Hackathon 2026</h3><p>KPRIET · Internal Hackathon participation</p><span class="date">10 SEP 2026</span></div></article>
+<article class="credential" data-img="assets/certificates/vijay-diwas-quiz.png"><img src="assets/certificates/vijay-diwas-quiz.png" alt="Vijay Diwas quiz certificate"><div class="credential-info"><h3>Vijay Diwas 2026</h3><p>HackerRank Campus Crew · Defence Knowledge Quiz</p><span class="date">16 DEC 2026</span></div></article>
+<article class="credential" data-img="assets/certificates/guvi-ai-ml-webinar.png"><img src="assets/certificates/guvi-ai-ml-webinar.png" alt="GUVI AI and machine learning webinar certificate"><div class="credential-info"><h3>AI & Machine Learning Webinar</h3><p>GUVI · Participation</p><span class="date">24 SEP 2026</span></div></article>
+<article class="credential" data-img="assets/certificates/gemini-certified-student.png"><img src="assets/certificates/gemini-certified-student.png" alt="Gemini Certified Student certificate"><div class="credential-info"><h3>Gemini Certified Student</h3><p>Google for Education · K12</p><span class="date">20 NOV 2026</span></div></article>
+<article class="credential" data-img="assets/certificates/simulink-onramp.png"><img src="assets/certificates/simulink-onramp.png" alt="Simulink Onramp certificate"><div class="credential-info"><h3>Simulink Onramp</h3><p>MathWorks · Course completion</p><span class="date">17 NOV 2026</span></div></article>
+<article class="credential" data-img="assets/certificates/data-analytics-webinar.png"><img src="assets/certificates/data-analytics-webinar.png" alt="Data Analytics webinar certificate"><div class="credential-info"><h3>Data Analytics Webinar</h3><p>Brand Monk Academy · NSDC</p><span class="date">18 NOV 2026</span></div></article>
+</div>
+</div></section>
+
+<section id="contact"><div class="wrap">
+<div class="contact"><div><div class="eyebrow">06 / START A CONVERSATION</div><h2>Let's connect and learn.</h2><p>Interested in engineering, technology, collaboration and continuous learning.</p></div>
+<div class="contact-links"><a href="https://www.linkedin.com/in/joshitha-m-994218432/" target="_blank" rel="noopener">LINKEDIN ↗</a><a href="mailto:mjoshitha07@gmail.com">EMAIL ↗</a></div></div>
+</div></section>
+</main>
+<footer class="wrap"><span>© 2026 JOSHITHA M · PORTFOLIO</span><span>LEARN · EXPLORE · BUILD</span></footer>
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Certificate preview"><button class="close" id="close" aria-label="Close">×</button><img id="largeImg" src="" alt="Certificate preview"></div>
+<script>
+const menu=document.getElementById('menu'), nav=document.getElementById('navlinks');
+menu.addEventListener('click',()=>nav.classList.toggle('show'));
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('show')));
+const box=document.getElementById('lightbox'), large=document.getElementById('largeImg');
+document.querySelectorAll('.credential').forEach(card=>card.addEventListener('click',()=>{large.src=card.dataset.img;box.classList.add('open')}));
+function closeBox(){box.classList.remove('open');large.src=''}
+document.getElementById('close').addEventListener('click',closeBox);
+box.addEventListener('click',e=>{if(e.target===box)closeBox()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeBox()});
+</script>
+</body></html>
