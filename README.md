@@ -22,3 +22,4 @@ Open `index.html` in a browser. For the best local preview, use VS Code Live Ser
 - The site uses the details visible in the supplied PDF. It does not invent project experience, grades, phone numbers or awards not shown there.
 - The monogram is used instead of a profile photograph because no portrait was included in the supplied PDF.
 - Google Fonts are loaded online; the site otherwise uses local assets.
+- JOSHITHA'S PORTFOLIO
